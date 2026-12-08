@@ -1191,6 +1191,15 @@
       "time": "19:45"
     },
     {
+      "id": "football-liverpool-401939112",
+      "title": "Nottingham Forest vs Liverpool",
+      "date": "2027-01-09",
+      "sport": "football",
+      "type": "match",
+      "detail": "English FA Cup · Away",
+      "time": "23:00"
+    },
+    {
       "id": "football-liverpool-758195",
       "title": "Liverpool vs Southampton",
       "date": "2025-09-24",

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-25T11:47:20.295Z",
+  "lastUpdated": "2026-12-08T14:17:03.621Z",
   "events": [
     {
       "id": "football-liverpool-740596",
@@ -3674,6 +3674,15 @@
       "type": "match",
       "detail": "English Premier League · Away",
       "time": "04:15"
+    },
+    {
+      "id": "football-liverpool-401939112",
+      "title": "Nottingham Forest vs Liverpool",
+      "date": "2027-01-09",
+      "sport": "football",
+      "type": "match",
+      "detail": "English FA Cup · Away",
+      "time": "23:00"
     },
     {
       "id": "tennis-154-2027",
