@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T18:01:35.038Z",
+  "lastUpdated": "2026-12-18T09:29:00.438Z",
   "events": [
     {
       "id": "football-liverpool-740596",
@@ -3694,6 +3694,15 @@
       "detail": "Grand Slam · Venue TBA"
     },
     {
+      "id": "football-liverpool-401945378",
+      "title": "Liverpool vs Crystal Palace",
+      "date": "2027-01-13",
+      "sport": "football",
+      "type": "match",
+      "detail": "English Carabao Cup · Home (Anfield)",
+      "time": "04:00"
+    },
+    {
       "id": "chess-tata-steel-masters-2027-period",
       "sport": "chess",
       "competition": "tata-steel-masters",
@@ -3750,6 +3759,15 @@
       "type": "match",
       "detail": "English Premier League · Home (Anfield)",
       "time": "20:30"
+    },
+    {
+      "id": "football-liverpool-401945376",
+      "title": "Crystal Palace vs Liverpool",
+      "date": "2027-02-03",
+      "sport": "football",
+      "type": "match",
+      "detail": "English Carabao Cup · Away",
+      "time": "04:00"
     },
     {
       "id": "football-liverpool-401878712",
