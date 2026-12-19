@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T09:29:00.438Z",
+  "lastUpdated": "2026-12-19T09:05:40.734Z",
   "events": [
     {
       "id": "football-liverpool-740596",
@@ -3685,15 +3685,6 @@
       "time": "01:15"
     },
     {
-      "id": "tennis-154-2027",
-      "title": "Australian Open",
-      "startDate": "2027-01-10",
-      "endDate": "2027-02-01",
-      "sport": "tennis",
-      "type": "tournament",
-      "detail": "Grand Slam · Venue TBA"
-    },
-    {
       "id": "football-liverpool-401945378",
       "title": "Liverpool vs Crystal Palace",
       "date": "2027-01-13",
@@ -3725,6 +3716,15 @@
       "time": "23:00"
     },
     {
+      "id": "tennis-154-2027",
+      "title": "Australian Open",
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-31",
+      "sport": "tennis",
+      "type": "tournament",
+      "detail": "Grand Slam · Melbourne, Australia"
+    },
+    {
       "id": "football-liverpool-401915360",
       "title": "Internazionale vs Liverpool",
       "date": "2027-01-20",
@@ -3752,6 +3752,14 @@
       "time": "04:00"
     },
     {
+      "id": "tennis-154-2027-semis",
+      "title": "Australian Open – Semis",
+      "date": "2027-01-29",
+      "sport": "tennis",
+      "type": "semifinal",
+      "detail": "Men's Singles · Melbourne, Australia"
+    },
+    {
       "id": "football-liverpool-401879155",
       "title": "Liverpool vs Everton",
       "date": "2027-01-30",
@@ -3759,6 +3767,14 @@
       "type": "match",
       "detail": "English Premier League · Home (Anfield)",
       "time": "20:30"
+    },
+    {
+      "id": "tennis-154-2027-final",
+      "title": "Australian Open – Final",
+      "date": "2027-01-31",
+      "sport": "tennis",
+      "type": "final",
+      "detail": "Men's Singles · Melbourne, Australia"
     },
     {
       "id": "football-liverpool-401945376",
