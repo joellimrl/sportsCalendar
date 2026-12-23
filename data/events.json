@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T09:05:40.734Z",
+  "lastUpdated": "2026-12-23T09:52:56.284Z",
   "events": [
     {
       "id": "football-liverpool-740596",
@@ -3687,7 +3687,7 @@
     {
       "id": "football-liverpool-401945378",
       "title": "Liverpool vs Crystal Palace",
-      "date": "2027-01-13",
+      "date": "2027-01-14",
       "sport": "football",
       "type": "match",
       "detail": "English Carabao Cup · Home (Anfield)",
@@ -3779,7 +3779,7 @@
     {
       "id": "football-liverpool-401945376",
       "title": "Crystal Palace vs Liverpool",
-      "date": "2027-02-03",
+      "date": "2027-02-04",
       "sport": "football",
       "type": "match",
       "detail": "English Carabao Cup · Away",
@@ -3788,11 +3788,11 @@
     {
       "id": "football-liverpool-401878712",
       "title": "Arsenal vs Liverpool",
-      "date": "2027-02-06",
+      "date": "2027-02-08",
       "sport": "football",
       "type": "match",
       "detail": "English Premier League · Away",
-      "time": "23:00"
+      "time": "00:30"
     },
     {
       "id": "football-liverpool-401879145",
@@ -3801,25 +3801,25 @@
       "sport": "football",
       "type": "match",
       "detail": "English Premier League · Away",
-      "time": "04:00"
+      "time": "03:30"
     },
     {
       "id": "football-liverpool-401878703",
       "title": "Liverpool vs Hull City",
-      "date": "2027-02-20",
+      "date": "2027-02-21",
       "sport": "football",
       "type": "match",
       "detail": "English Premier League · Home (Anfield)",
-      "time": "23:00"
+      "time": "22:00"
     },
     {
       "id": "football-liverpool-401879129",
       "title": "Tottenham Hotspur vs Liverpool",
-      "date": "2027-02-27",
+      "date": "2027-02-28",
       "sport": "football",
       "type": "match",
       "detail": "English Premier League · Away",
-      "time": "23:00"
+      "time": "01:30"
     },
     {
       "id": "football-liverpool-401879125",
